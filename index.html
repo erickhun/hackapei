@@ -1,59 +1,37 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-style="cal">
 <head>
 <meta charset="utf-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-N2DCSBS62H"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'G-N2DCSBS62H');
-</script>
-
-<!-- ============ Primary SEO ============ -->
-<title>Hackapei — Weekly Co-Working &amp; Demos for Builders in Taipei</title>
-<meta name="description" content="Taipei's chapter of the Hacka* Network — builders shipping their own projects. Co-work, demo, and trade real feedback every Thursday in Taipei. Free to join." />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>Hackapei: Thursday co-working for builders in Taipei</title>
+<meta name="description" content="Every Thursday in Taipei, builders work on their own products and help each other get users and get paid. Free to register. 每週四在台北，一起找用戶、一起賺錢。" />
 <link rel="canonical" href="https://hackapei.com/" />
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
 <meta name="author" content="Hackapei" />
-<meta name="theme-color" content="#0a0608" />
+<meta name="theme-color" content="#0a7d3b" />
 
-<!-- ============ Open Graph ============ -->
 <meta property="og:type" content="website" />
 <meta property="og:site_name" content="Hackapei" />
-<meta property="og:title" content="Taipei's weekly co-working &amp; demos for builders" />
-<meta property="og:description" content="Taipei's chapter of the Hacka* Network. Builders shipping their own projects — co-work, demo, and trade real feedback every Thursday in Taipei. Free to join." />
+<meta property="og:title" content="Building is the easy part now. Thursdays are for getting users and getting paid." />
+<meta property="og:description" content="Every Thursday in Taipei, 10:00 to 17:30. Builders work on their own products and help each other sell. Free to register on Luma." />
 <meta property="og:url" content="https://hackapei.com/" />
-<meta property="og:image" content="https://hackapei.com/og-image.jpg" />
+<meta property="og:image" content="https://hackapei.com/og-calendar.jpg" />
 <meta property="og:image:type" content="image/jpeg" />
 <meta property="og:image:width" content="1200" />
 <meta property="og:image:height" content="630" />
-<meta property="og:image:alt" content="Hackapei — Hacker Taipei, part of the Hacka* Network" />
+<meta property="og:image:alt" content="A tear-off calendar page for Thursday reading: Building is the easy part now. Thursdays are for getting users and getting paid. Beside it, builders at a Hackapei Thursday in Taipei." />
 <meta property="og:locale" content="en_US" />
 <meta property="og:locale:alternate" content="zh_TW" />
 
-<!-- ============ Twitter ============ -->
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="Taipei's weekly co-working &amp; demos for builders" />
-<meta name="twitter:description" content="Taipei's chapter of the Hacka* Network. Builders shipping their own projects — co-work, demo, and trade real feedback every Thursday in Taipei. Free to join." />
-<meta name="twitter:image" content="https://hackapei.com/og-image.jpg" />
-<meta name="twitter:image:alt" content="Hackapei — Hacker Taipei" />
+<meta name="twitter:title" content="Building is the easy part now. Thursdays are for getting users and getting paid." />
+<meta name="twitter:description" content="Every Thursday in Taipei, 10:00 to 17:30. Builders work on their own products and help each other sell. Free to register on Luma." />
+<meta name="twitter:image" content="https://hackapei.com/og-calendar.jpg" />
+<meta name="twitter:image:alt" content="A Thursday calendar page and builders at Hackapei in Taipei" />
 
-<!-- ============ Icons ============ -->
-<link rel="icon" type="image/svg+xml" href="favicon.svg" />
-<link rel="alternate icon" href="favicon.svg" />
-<link rel="apple-touch-icon" href="favicon.svg" />
+<link rel="icon" type="image/svg+xml" href="favicon-calendar.svg" />
+<link rel="apple-touch-icon" href="favicon-calendar.svg" />
 
-<!-- ============ Fonts ============ -->
-<link rel="preconnect" href="https://fonts.googleapis.com" />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&family=Noto+Sans+TC:wght@500;700;900&display=swap" />
-
-<!-- ============ Structured data ============ -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -64,7 +42,7 @@
       "url": "https://hackapei.com/",
       "name": "Hackapei",
       "alternateName": "Hacker Taipei",
-      "inLanguage": "en",
+      "inLanguage": ["en", "zh-Hant"],
       "publisher": { "@id": "https://hackapei.com/#org" }
     },
     {
@@ -73,390 +51,698 @@
       "name": "Hackapei",
       "alternateName": "Hacker Taipei",
       "url": "https://hackapei.com/",
-      "logo": "https://hackapei.com/og-image.jpg",
-      "image": "https://hackapei.com/og-image.jpg",
-      "description": "Taipei's chapter of the Hacka* Network — a community-run group of indie makers, coders, designers and hardware hackers who build their own projects and meet every Thursday for co-working and demos in Taipei.",
-      "parentOrganization": {
-        "@type": "Organization",
-        "name": "Hacka* Network",
-        "url": "https://hacka.network"
-      },
+      "image": "https://hackapei.com/og-calendar.jpg",
+      "description": "Taipei's chapter of the Hacka* Network. Builders work on their own products every Thursday and help each other get users and revenue.",
+      "parentOrganization": { "@type": "Organization", "name": "Hacka* Network", "url": "https://hacka.network" },
       "areaServed": { "@type": "City", "name": "Taipei" },
-      "location": {
-        "@type": "Place",
-        "name": "Taipei",
-        "address": { "@type": "PostalAddress", "addressLocality": "Taipei", "addressCountry": "TW" }
-      }
+      "sameAs": ["https://luma.com/hackapei"]
     },
     {
       "@type": "EventSeries",
-      "@id": "https://hackapei.com/#meetup",
-      "name": "Hackapei Weekly Co-Working & Demos",
-      "description": "A weekly Thursday gathering in Taipei for indie makers, coders, designers and hardware hackers to co-work on their own projects and demo what they built.",
+      "@id": "https://hackapei.com/#thursdays",
+      "name": "Hackapei Thursdays",
+      "description": "A weekly Thursday in Taipei where developers, designers, PMs and founders work on their own products, say one goal at 10:00 and demo at 17:00. The focus is getting users and getting paid.",
+      "url": "https://luma.com/hackapei",
+      "image": "https://hackapei.com/og-calendar.jpg",
       "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
       "eventSchedule": {
         "@type": "Schedule",
         "repeatFrequency": "P1W",
         "byDay": "https://schema.org/Thursday",
         "startTime": "10:00",
-        "endTime": "18:00"
+        "endTime": "17:30",
+        "scheduleTimezone": "Asia/Taipei"
       },
       "location": {
         "@type": "Place",
-        "name": "Taipei (Da'an / Xinyi / Ximen — rotates weekly)",
+        "name": "Taipei",
         "address": { "@type": "PostalAddress", "addressLocality": "Taipei", "addressCountry": "TW" }
       },
-      "organizer": { "@id": "https://hackapei.com/#org" },
-      "isAccessibleForFree": true,
-      "offers": {
-        "@type": "Offer",
-        "price": "0",
-        "priceCurrency": "TWD",
-        "availability": "https://schema.org/InStock",
-        "url": "https://luma.com/hackapei"
-      }
-    },
-    {
-      "@type": "FAQPage",
-      "@id": "https://hackapei.com/#faq",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "Do I have to be a hardcore coder?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Nope — but you do need to be building your own project and actively pushing it toward users or revenue. Designers, hardware hackers, indie founders all welcome — just come ready to do the work on your own thing. Not the right fit if you're here to network, or doing agency / freelance / client work." }
-        },
-        {
-          "@type": "Question",
-          "name": "Where exactly do you meet?",
-          "acceptedAnswer": { "@type": "Answer", "text": "We find a calm space to focus — usually a co-working spot around Da'an / Xinyi or Ximen, a short walk from the MRT, where everyone grabs a day pass so we can actually be productive. The venue rotates week to week — you'll get the exact address once you're approved." }
-        },
-        {
-          "@type": "Question",
-          "name": "How much does it cost?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Free. You cover your own day pass, coffee and lunch." }
-        },
-        {
-          "@type": "Question",
-          "name": "What do I actually get out of it?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Honest feedback from other builders, people to think through problems with, and the accountability of demoing what you shipped that day. Everyone's heads-down on their own project — chasing users, revenue, or that first dollar — so the room actually gets what you're working on." }
-        },
-        {
-          "@type": "Question",
-          "name": "How do I actually get in?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Hit Request to Join on the event above and tell us what you're working on. We're invite-first — once you're approved, you'll get everything you need for Thursday." }
-        }
-      ]
+      "organizer": { "@id": "https://hackapei.com/#org" }
     }
   ]
 }
 </script>
-
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Funnel+Sans:wght@400;600&family=Noto+Sans+TC:wght@400;500;700;900&family=Noto+Serif+TC:wght@700;900&display=swap" rel="stylesheet" />
 <style>
-/* ============================================================
-   Hacka* Network design tokens (colors, type, spacing, effects)
-   + Taipei night-market theme. Inlined for fast first paint.
-   ============================================================ */
 :root{
-  /* neutrals */
-  --black:#000;--ink-900:#07070a;--ink-800:#0d0d12;--ink-700:#14141b;--ink-600:#1d1d27;--ink-500:#2a2a36;--ink-400:#3a3a48;
-  --white:#fff;--gray-100:#e6e6ec;--gray-300:#b4b4c0;--gray-400:#8a8a99;--gray-500:#5c5c6b;--gray-600:#3d3d49;
-  /* brand blue */
-  --blue-700:#2438c9;--blue-600:#2f48f0;--blue-500:#3d5bff;--blue-400:#6079ff;--blue-300:#8fa0ff;--blue-200:#b9c2ff;
-  --blue-glow:rgba(61,91,255,.35);--blue-wash:rgba(61,91,255,.10);
-  --status-live:#46d36a;
-  /* semantic */
-  --bg-page:var(--black);--bg-card:var(--ink-800);--bg-hover:var(--ink-700);
-  --text-strong:var(--gray-100);--text-body:var(--gray-300);--text-muted:var(--gray-400);--text-faint:var(--gray-500);
-  --text-on-accent:var(--white);--text-link:#ffc36b;
-  --border-subtle:var(--ink-600);--border-default:var(--ink-500);
-  /* type */
-  --font-mono:'Space Mono','Departure Mono',ui-monospace,'SFMono-Regular',Menlo,Consolas,monospace;
-  --font-display:'Space Grotesk',ui-sans-serif,system-ui,-apple-system,'Segoe UI',sans-serif;--font-body:var(--font-mono);
-  --font-cjk:'Noto Sans TC','PingFang TC','Microsoft JhengHei','Heiti TC',sans-serif;
-  --text-2xs:.6875rem;--text-xs:.75rem;--text-sm:.875rem;--text-base:1rem;--text-md:1.125rem;--text-lg:1.375rem;--text-xl:1.75rem;--text-2xl:2.5rem;--text-3xl:3.5rem;--text-4xl:5rem;--text-5xl:7rem;
-  --weight-bold:700;
-  --leading-pixel:1;--leading-snug:1.4;--leading-body:1.6;
-  --tracking-wide:.06em;--tracking-caps:.14em;--tracking-pixel:.02em;
-  /* spacing */
-  --space-1:.25rem;--space-2:.5rem;--space-3:.75rem;--space-4:1rem;--space-5:1.5rem;--space-6:2rem;--space-7:3rem;--space-8:4rem;--space-9:6rem;--space-10:8rem;
-  --radius-none:0;
-  --container-md:860px;--page-gutter:var(--space-5);
-  /* effects */
-  --glow-red-md:0 0 22px rgba(255,59,107,.5);--glow-text:0 0 16px rgba(255,178,62,.45);--glow-red-text:0 0 18px rgba(255,59,107,.55);
-  --scanline:repeating-linear-gradient(to bottom,transparent 0 2px,rgba(255,255,255,.015) 2px 3px);
-  --ease-out:cubic-bezier(.16,1,.3,1);--dur-fast:120ms;--dur-base:200ms;
-  /* taipei night-market neon */
-  --tp-ruby:#ff3b6b;--tp-red-600:#d92643;--tp-vermillion:#ef3b2d;--tp-gold:#ffb23e;--tp-jade:#27c2a0;--tp-glass:#5fd0e6;
-  --tp-glow-ruby:0 0 16px rgba(255,59,107,.55);--tp-glow-gold:0 0 16px rgba(255,178,62,.50);--tp-glow-jade:0 0 16px rgba(39,194,160,.50);
-  --ye-gutter:clamp(20px,5vw,56px);
+  --cols:3; --gap:2px; --pad:0px; --ar:.5625; --bar:54px; --ease:cubic-bezier(.16,1,.3,1);
+  --tw:calc((100cqw - (var(--cols) - 1) * var(--gap)) / var(--cols) - .05px);
+  --th:calc(var(--tw) / var(--ar));
+  --sayw:calc(var(--tw) * 2 + var(--gap));
+  --ming:"Noto Serif TC",serif; --hei:"Noto Sans TC",sans-serif;
+  --text:"Funnel Sans","Noto Sans TC",ui-sans-serif,system-ui,sans-serif;
 }
-
+@media (min-width:700px){:root{--cols:5}}
+@media (min-width:1000px){:root{--cols:6}}
+@media (min-width:1360px){:root{--cols:8}}
 *{box-sizing:border-box}
-html{scroll-behavior:smooth}
-html,body{margin:0;background:var(--bg-page)}
-body{font-family:var(--font-body);color:var(--text-body);-webkit-font-smoothing:antialiased}
+html{scroll-behavior:smooth;scroll-padding-top:calc(var(--bar) + 12px)}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--text);font-size:17px;line-height:1.45;-webkit-font-smoothing:antialiased;padding-bottom:76px}
+::selection{background:var(--acc);color:#fff}
+:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
 a{color:inherit}
-img{max-width:100%;height:auto}
+button{font:inherit;color:inherit;cursor:pointer}
+.nb{white-space:nowrap}
+.plain{max-width:62ch;margin:0 auto;padding:24px 18px}
+.plain h1,.plain h2,.plain h3,.plain p,.plain ul,.plain blockquote{margin:0 0 14px}
+.plain h1{font:900 30px/1.2 var(--hei);letter-spacing:-.01em}
+.plain h2{font:900 23px/1.25 var(--hei);margin-top:34px}
+.plain h3{font:700 18px/1.35 var(--hei);margin:22px 0 6px}
+h1,h2,h3,p{margin:0}
 
-.visually-hidden{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
-.skip-link{position:absolute;left:-9999px;top:0;z-index:200;background:var(--tp-red-600);color:#fff;padding:var(--space-3) var(--space-4);font-family:var(--font-body);font-weight:700;text-decoration:none}
-.skip-link:focus{left:var(--space-4);top:var(--space-4)}
+/* top bar */
+.bar{position:sticky;top:0;z-index:20;height:var(--bar);display:flex;align-items:center;justify-content:space-between;padding:0 14px}
+.mark{font-size:22px;text-decoration:none}
+.bar-meta{font-size:14px}
+.bar .go{display:none;align-items:center;gap:8px;text-decoration:none;font-size:16px;padding:10px 16px}
 
-/* ---- page shell + backdrop ---- */
-.ye-page{min-height:100vh;display:flex;flex-direction:column;position:relative;overflow-x:clip}
-.ye-main{flex:1}
-.ye-backdrop{position:fixed;inset:0;z-index:0;pointer-events:none;
-  background:
-    radial-gradient(circle at 50% -8%,rgba(255,59,107,.22),transparent 46%),
-    radial-gradient(circle at 88% 10%,rgba(255,178,62,.14),transparent 42%),
-    radial-gradient(circle at 6% 32%,rgba(229,53,43,.10),transparent 44%),
-    radial-gradient(circle at 50% 118%,rgba(255,140,64,.12),transparent 55%),
-    radial-gradient(circle at 92% 78%,rgba(39,194,160,.06),transparent 40%),
-    var(--black);}
-.ye-backdrop::after{content:'';position:absolute;inset:0;background:var(--scanline);opacity:.5}
-.ye-page>*:not(.ye-backdrop){position:relative;z-index:1}
+/* layout: first screen is a grid, every Thursday is a wrapping row that always fills */
+.hero{display:grid;grid-template-columns:repeat(var(--cols),minmax(0,1fr));gap:var(--gap);padding:var(--pad) var(--pad) var(--gap)}
+.grp{display:flex;flex-wrap:wrap;gap:var(--gap);padding:0 var(--pad) var(--gap);container-type:inline-size}
+.tile{position:relative;overflow:hidden;border:0;padding:0;display:block;background:#dcdcdc}
+.hero .tile{aspect-ratio:var(--ar);width:100%}
+.grp>.tile{flex:0 0 var(--tw);min-height:var(--th)}
+.grp>.tile:nth-last-child(2){flex-grow:1}
+.tile img,.tile video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.tile video{opacity:0;transition:opacity .25s linear}
+.tile.playing video{opacity:1}
+.tile::after{content:"";position:absolute;inset:0;box-shadow:inset 0 0 0 0 var(--acc);transition:box-shadow .18s var(--ease)}
+.tile:focus-visible::after{box-shadow:inset 0 0 0 4px var(--acc)}
+.h4,.h5,.h6,.h7,.h8{display:none}
+.hook{grid-column:1/-1;display:flex;flex-direction:column;gap:18px;min-width:0}
+.hook h1{text-wrap:balance}
+/* the last part of the headline changes on a timer; every line sits in one grid cell, so the tallest sets the height */
+.rot{display:grid}
+.rl{grid-area:1/1;visibility:hidden;text-wrap:balance}
+.rl.on,.rl.out{visibility:visible}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.hook .sub{margin-top:12px;max-width:36ch;text-wrap:pretty}
+.hook .zh{margin-top:10px}
+.luma{display:flex;align-items:center;justify-content:space-between;gap:14px;text-decoration:none;font-size:19px;padding:16px 18px;transition:background .18s var(--ease),color .18s var(--ease),transform .18s var(--ease)}
+.luma:active{transform:translateY(1px)}
+.luma svg{flex:none}
+.hook small{display:block;margin-top:10px;font-size:14px}
+.day{flex:0 0 var(--tw);min-height:var(--th);display:flex;flex-direction:column;min-width:0;cursor:pointer;position:relative}
+.say{flex:999 1 var(--sayw);min-height:var(--th);min-width:0;display:flex;flex-direction:column;justify-content:center;padding:26px 16px 30px;margin:0}
+.say h3{text-wrap:balance}
+.say p{margin-top:12px;max-width:40ch;text-wrap:pretty}
+.say .zh{margin-top:10px;font-size:15px}
+.say cite{display:block;font-style:normal;font-size:14px;margin-top:14px}
+.joinfill{text-decoration:none;justify-content:space-between}
+.joinfill b{display:flex;align-items:center;gap:14px}
 
-/* ---- NavBar ---- */
-.nav{max-width:var(--container-md);margin:0 auto;width:100%;border-bottom:1px solid var(--border-subtle);
-  display:flex;align-items:center;justify-content:center;gap:var(--space-6);padding:var(--space-4) var(--page-gutter);font-family:var(--font-body)}
-.nav-list{display:flex;align-items:center;gap:var(--space-6);list-style:none;margin:0;padding:0}
-.nav-list a{font-size:var(--text-sm);letter-spacing:var(--tracking-wide);color:var(--text-muted);text-decoration:none;transition:color var(--dur-fast) var(--ease-out)}
-.nav-list a:hover,.nav-list a:focus-visible{color:var(--text-strong)}
-.nav-list a[aria-current="page"]{color:var(--tp-ruby)}
+/* the end of the page: member projects, then Luma */
+.tail{padding:0 var(--pad) var(--pad)}
+.made{display:flex;align-items:baseline;justify-content:space-between;gap:12px;padding:52px 14px 14px}
+.made .zh{font-size:15px;white-space:nowrap}
+.projs{display:flex;flex-wrap:wrap;gap:var(--gap)}
+.proj{flex:1 1 100%;display:grid;grid-template-columns:76px 1fr;gap:4px 14px;align-items:start;padding:14px;text-decoration:none;min-width:0}
+.proj img{width:76px;height:76px;border-radius:22.5%;object-fit:cover;grid-row:span 2;background:#fff;box-shadow:0 0 0 1px rgba(0,0,0,.14);transition:transform .25s var(--ease)}
+.proj:hover img{transform:scale(1.06) rotate(-2deg)}
+.proj b{display:block;font-size:21px;line-height:1.1}
+.proj .p-d{display:block;margin-top:4px;font-size:15px;line-height:1.35}
+.proj .p-h{grid-column:2;display:flex;align-items:center;gap:6px;font-size:14px;font-weight:600}
+.proj .p-h svg{width:15px;height:15px;transition:transform .18s var(--ease)}
+.proj:hover .p-h svg{transform:translateX(3px)}
+.proj-ask{flex:1 1 100%;padding:18px 14px 22px}
+.proj-ask p{margin-top:8px;max-width:34ch}
+.door{display:grid;gap:22px;padding:56px 14px 0}
+.facts{margin:16px 0 20px;padding:0;list-style:none}
+.facts li{display:grid;grid-template-columns:5.2em 1fr;gap:10px;padding:10px 0}
+.facts b{font-weight:600}
+.cal{overflow:hidden;background:#f4f4f5;min-height:520px}
+.cal iframe{display:block;width:100%;height:520px;border:0}
+.foot{padding:36px 14px 10px;font-size:14px}
+.foot button{background:none;border:0;padding:0;font:inherit;color:inherit}
 
-/* ---- Wordmark ---- */
-.wordmark{font-family:var(--font-display);font-weight:var(--weight-bold);line-height:var(--leading-pixel);letter-spacing:var(--tracking-pixel);text-transform:uppercase;margin:0;display:inline-flex;align-items:baseline;gap:.12em;color:var(--tp-ruby)}
-.wordmark--sm{font-size:var(--text-lg)}
-.wordmark--md{font-size:var(--text-xl)}
+/* pinned Join bar on phones */
+.pin{position:fixed;left:0;right:0;bottom:0;z-index:30;transform:translateY(110%);transition:transform .35s var(--ease);padding:10px 12px calc(10px + env(safe-area-inset-bottom))}
+.pin.on{transform:none}
+.pin .luma{padding:14px 16px;font-size:18px}
 
-/* ---- Button ---- */
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:.6em;font-family:var(--font-body);font-weight:var(--weight-bold);
-  letter-spacing:var(--tracking-caps);text-transform:uppercase;text-decoration:none;border:1px solid var(--tp-ruby);border-radius:var(--radius-none);
-  cursor:pointer;transition:background var(--dur-base) var(--ease-out),box-shadow var(--dur-base) var(--ease-out),transform var(--dur-fast) var(--ease-out);white-space:nowrap}
-.btn--lg{padding:16px 32px;font-size:var(--text-base)}
-.btn--sm{padding:10px 18px;font-size:var(--text-sm)}
-.btn--primary{background:var(--tp-red-600);color:var(--text-on-accent)}
-.btn--primary:hover{box-shadow:var(--glow-red-md)}
-.btn--secondary{background:transparent;color:var(--tp-gold);border-color:rgba(255,178,62,.55)}
-.btn--secondary:hover{background:rgba(255,178,62,.08);box-shadow:0 0 16px rgba(255,178,62,.25)}
-.btn:active{transform:translateY(1px)}
-.btn:focus-visible{outline:2px solid var(--tp-gold);outline-offset:3px}
+/* viewer: one Thursday as a story */
+.viewer{position:fixed;inset:0;z-index:50;background:#0b0b0c;color:#fff;display:none;align-items:center;justify-content:center}
+.viewer.open{display:flex}
+.stage{position:relative;height:min(100dvh,177.78vw);aspect-ratio:9/16;max-width:100vw;background:#000;overflow:hidden}
+.stage video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.bars{position:absolute;top:10px;left:10px;right:10px;display:flex;gap:3px;z-index:2}
+.bars i{flex:1;height:3px;border-radius:2px;background:rgba(255,255,255,.35);overflow:hidden}
+.bars i b{display:block;height:100%;width:0;background:#fff}
+.bars i.done b{width:100%}
+.bars i.now b{animation:fill 3s linear forwards}
+.paused .bars i.now b{animation-play-state:paused}
+@keyframes fill{to{width:100%}}
+.v-top{position:absolute;top:22px;left:12px;right:4px;z-index:3;display:flex;justify-content:space-between;align-items:center;font:600 16px/1.2 "Funnel Sans","Noto Sans TC",sans-serif;text-shadow:0 1px 8px rgba(0,0,0,.6)}
+.v-top button{background:none;border:0;padding:10px;display:grid;place-items:center;color:#fff;font:600 14px/1 "Funnel Sans",sans-serif}
+.v-top .v-btns{display:flex;align-items:center}
+.v-hit{position:absolute;top:64px;bottom:96px;width:42%;z-index:2;background:none;border:0}
+.v-prev{left:0}.v-next{right:0}
+.v-cta{position:absolute;left:12px;right:12px;bottom:calc(14px + env(safe-area-inset-bottom));z-index:3}
 
-/* ---- inline Link ---- */
-.link{color:var(--text-link);text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1px;transition:text-shadow var(--dur-fast) var(--ease-out)}
-.link:hover{text-shadow:var(--glow-text)}
-.ye-est .link{font-family:var(--font-display);font-size:.82em;letter-spacing:.04em}
+/* hidden things */
+.toast{position:fixed;left:50%;bottom:92px;z-index:60;transform:translate(-50%,20px);opacity:0;padding:11px 18px;font-size:16px;line-height:1.3;max-width:calc(100vw - 32px);text-align:center;transition:opacity .25s var(--ease),transform .25s var(--ease);pointer-events:none}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+.fa{position:fixed;top:-90px;z-index:55;display:grid;place-items:center;pointer-events:none;animation:fall var(--t,3s) cubic-bezier(.3,0,.75,.8) var(--d,0s) forwards,sway var(--s,.9s) ease-in-out var(--d,0s) infinite alternate}
+@keyframes fall{to{translate:0 calc(100vh + 180px)}}
+@keyframes sway{from{transform:translateX(-24px) rotate(-26deg)}to{transform:translateX(24px) rotate(26deg)}}
+.shuffling>*{animation:mix .9s var(--ease)}
+.shuffling>*:nth-child(3n){animation-direction:reverse}
+.shuffling>*:nth-child(4n+1){animation-delay:.06s}
+@keyframes mix{20%{transform:translate(7px,-5px) rotate(2.5deg)}45%{transform:translate(-8px,6px) rotate(-3deg)}70%{transform:translate(5px,3px) rotate(1.5deg)}}
+.truck{position:fixed;left:0;bottom:84px;z-index:55;width:150px;height:74px;pointer-events:none;animation:drive 6.5s linear forwards}
+.truck i{position:absolute;display:block}
+.truck .tb{left:0;bottom:16px;width:104px;height:50px;background:#f6c300;border-radius:5px 3px 3px 5px}
+.truck .tb::before{content:"";position:absolute;left:0;right:0;bottom:0;height:9px;background:#d9a900;border-radius:0 0 3px 5px}
+.truck .tb::after{content:"垃圾車";position:absolute;inset:9px 0 auto 0;text-align:center;font:900 16px/1 "Noto Sans TC",sans-serif;color:#111}
+.truck .tc{left:108px;bottom:16px;width:40px;height:40px;background:#f6c300;border-radius:3px 12px 3px 3px}
+.truck .tc::after{content:"";position:absolute;right:5px;top:6px;width:19px;height:14px;background:#bfe6ff;border-radius:2px 8px 2px 2px}
+.truck .tw{bottom:5px;width:24px;height:24px;border-radius:50%;background:radial-gradient(#999 0 4px,#111 4.5px)}
+.truck .w1{left:16px}.truck .w2{left:112px}
+@keyframes drive{from{transform:translateX(-170px)}to{transform:translateX(calc(100vw + 20px))}}
 
-/* ---- lantern string ---- */
-.ye-lanterns{position:absolute;top:0;left:0;right:0;height:64px;z-index:3;pointer-events:none;display:flex;align-items:flex-start;justify-content:space-around;border-top:1px solid rgba(255,178,62,.22)}
-.ye-lantern{width:20px;height:16px;margin-top:14px;border-radius:50%;position:relative;transform-origin:top center;animation:ye-sway 5.5s ease-in-out infinite;
-  background:repeating-linear-gradient(90deg,rgba(0,0,0,.16) 0 1px,transparent 1px 4px),radial-gradient(circle at 50% 32%,#ff9d7e,var(--tp-vermillion) 62%,#b71f16);
-  box-shadow:0 0 18px rgba(239,59,45,.55)}
-.ye-lantern::before{content:'';position:absolute;left:50%;top:-14px;width:1px;height:14px;background:rgba(255,178,62,.4);transform:translateX(-50%)}
-.ye-lantern::after{content:'';position:absolute;left:50%;bottom:-4px;width:4px;height:4px;background:var(--tp-gold);transform:translateX(-50%);border-radius:0 0 2px 2px;box-shadow:0 5px 0 -1px rgba(239,59,45,.7)}
-.ye-lantern:nth-child(3n){width:15px;height:12px;margin-top:17px;animation-delay:-.6s}
-.ye-lantern:nth-child(3n+2){width:18px;height:14px;margin-top:15px;animation-delay:-3.1s}
-.ye-lantern:nth-child(4n+1){animation-delay:-1.8s}
-@keyframes ye-sway{0%,100%{transform:rotate(-6deg)}50%{transform:rotate(6deg)}}
-
-/* ---- taipei 101 silhouette ---- */
-.ye-101{position:absolute;right:clamp(24px,5vw,90px);bottom:0;width:132px;z-index:1;opacity:.3;filter:drop-shadow(0 0 12px rgba(255,59,107,.45))}
-
-/* ---- hero ---- */
-.ye-hero{position:relative;overflow:hidden;padding:var(--space-10) var(--ye-gutter) var(--space-9);min-height:540px;display:flex}
-.ye-hero-inner{position:relative;z-index:4;max-width:var(--container-md);margin:0 auto;width:100%;display:flex;flex-direction:column;align-items:center;text-align:center;gap:var(--space-4);justify-content:center}
-.ye-mark{font-size:clamp(2.6rem,10vw,var(--text-5xl));line-height:1;color:#ff4d78;text-shadow:0 0 14px rgba(255,59,107,.65),0 0 46px rgba(255,59,107,.38),0 0 96px rgba(229,53,43,.28)}
-.ye-emoji{font-size:1.5rem;letter-spacing:.45rem;margin:0}
-.ye-est{font-size:var(--text-sm);letter-spacing:var(--tracking-wide);color:var(--text-muted);margin:0}
-.ye-cta-row{display:flex;gap:var(--space-3);flex-wrap:wrap;justify-content:center;margin-top:var(--space-2)}
-.ye-lead{font-size:var(--text-md);line-height:var(--leading-body);color:var(--text-strong);margin:0 0 var(--space-5);max-width:600px;text-wrap:pretty}
-.ye-lead strong{color:#fff}
-.heroC{padding-top:var(--space-9);padding-bottom:var(--space-9);min-height:auto;justify-content:flex-start}
-.heroC .ye-hero-inner{padding-top:var(--space-7)}
-
-/* ---- sections ---- */
-.ye-section{max-width:var(--container-md);margin:0 auto;padding:var(--space-8) var(--ye-gutter)}
-.ye-section+.ye-section{border-top:1px solid var(--border-subtle)}
-.ye-body{font-size:var(--text-base);line-height:var(--leading-body);color:var(--text-body);margin:0 0 var(--space-4);text-wrap:pretty}
-.ye-body strong{color:var(--text-strong)}
-.ye-join-head{display:flex;align-items:center;gap:var(--space-4);flex-wrap:wrap;margin-bottom:var(--space-2)}
-
-/* schedule */
-.ye-schedule{display:flex;flex-direction:column;gap:var(--space-4);padding-left:var(--space-4);border-left:2px solid var(--tp-gold);margin:var(--space-5) 0 var(--space-6)}
-.sched-item{font-family:var(--font-body);font-size:var(--text-md);line-height:var(--leading-snug);color:var(--text-body);display:flex;flex-wrap:wrap;align-items:baseline;gap:.4em}
-.sched-time{font-weight:var(--weight-bold);color:var(--text-strong);white-space:nowrap}
-.sched-dash{color:var(--text-faint)}
-.sched-label{color:var(--text-strong)}
-.sched-note{color:var(--text-muted)}
-
-/* ---- Luma calendar embed ---- */
-.ye-cal{margin-top:var(--space-5);position:relative;border:1px solid var(--border-default);
-  background:var(--bg-card);box-shadow:0 0 22px rgba(39,194,160,.16),inset 0 0 0 1px rgba(255,255,255,.02)}
-.ye-cal::before{content:'';position:absolute;inset:0;pointer-events:none;
-  box-shadow:inset 0 0 0 1px rgba(39,194,160,.28)}
-.ye-cal iframe{display:block;width:100%;height:440px;border:0;background:transparent}
-.ye-cal-foot{display:flex;align-items:center;justify-content:space-between;gap:var(--space-4);flex-wrap:wrap;margin-top:var(--space-4)}
-.ye-cal-note{font-size:var(--text-xs);color:var(--text-faint);margin:0;letter-spacing:var(--tracking-wide)}
-@media (max-width:760px){.ye-cal iframe{height:480px}}
-
-/* ---- FAQ (native details/summary, zero-JS) ---- */
-.ye-faq{display:flex;flex-direction:column}
-.ye-faq-item{border-top:1px solid var(--border-subtle)}
-.ye-faq-item:last-child{border-bottom:1px solid var(--border-subtle)}
-.ye-faq-item>summary{list-style:none;display:flex;align-items:center;gap:var(--space-4);width:100%;cursor:pointer;
-  padding:var(--space-5) 0;color:var(--text-strong);font-size:var(--text-md);line-height:1.4;text-wrap:pretty;transition:color var(--dur-base) var(--ease-out)}
-.ye-faq-item>summary::-webkit-details-marker{display:none}
-.ye-faq-item>summary::marker{content:''}
-.ye-faq-item>summary:hover{color:#fff}
-.ye-faq-item>summary:focus-visible{outline:2px solid var(--tp-gold);outline-offset:3px}
-.ye-faq-sign{flex:0 0 auto;width:1.4em;font-family:var(--font-mono);font-weight:700;color:var(--tp-ruby);text-shadow:var(--tp-glow-ruby)}
-.ye-faq-sign::before{content:'+'}
-.ye-faq-item[open]>summary .ye-faq-sign{color:var(--tp-jade);text-shadow:var(--tp-glow-jade)}
-.ye-faq-item[open]>summary .ye-faq-sign::before{content:'\2013'}
-.ye-faq-a-inner{padding:0 0 var(--space-6) calc(1.4em + var(--space-4));font-size:var(--text-base);line-height:var(--leading-body);color:var(--text-body);text-wrap:pretty}
-.ye-faq-a-inner strong{color:var(--text-strong)}
-
-/* ---- footer ---- */
-.ye-footer{border-top:1px solid var(--border-subtle);padding:var(--space-8) var(--ye-gutter);max-width:var(--container-md);margin:0 auto;width:100%;display:flex;flex-direction:column;align-items:center;gap:var(--space-4);text-align:center}
-.ye-foot-row{display:flex;align-items:center;gap:var(--space-4)}
-.ye-foot-row .wordmark{color:var(--tp-ruby);text-shadow:var(--glow-red-text)}
-.ye-foot-fine{font-size:var(--text-xs);color:var(--text-faint);margin:0;letter-spacing:var(--tracking-wide)}
-
-/* ---- responsive / motion ---- */
-@media (max-width:1180px){.ye-101{display:none}}
-@media (max-width:760px){
-  .heroC{padding-top:var(--space-7);padding-bottom:var(--space-7)}
-  .heroC .ye-hero-inner{padding-top:var(--space-5)}
-  .ye-cta-row{flex-wrap:nowrap;width:100%}
-  .ye-cta-row .btn{flex:1 1 0;min-width:0;padding:14px 12px;font-size:var(--text-sm);letter-spacing:var(--tracking-wide)}
-  .ye-lanterns .ye-lantern:nth-child(even){display:none}
+@media (min-width:700px){
+  body{padding-bottom:0}
+  .pin{display:none}
+  .bar{padding:0 22px}
+  .bar .go{display:inline-flex}
+  .hero .tile{aspect-ratio:auto;height:100%;min-height:0}
+  .hook{grid-column:2/span 3;grid-row:1/span 2}
+  .h4{display:block}
+  .say{padding:22px 26px}
+  .made{padding:72px 22px 16px}
+  .proj{flex:1 1 150px;display:flex;flex-direction:column;gap:10px}
+  .proj img{width:min(100%,104px);height:auto;aspect-ratio:1}
+  .proj b{font-size:18px}
+  .proj .p-d{font-size:14px}
+  .proj .p-h{margin-top:auto;padding-top:10px;font-size:13px}
+  .proj-ask{flex:1 1 150px;padding:14px}
+  .door{grid-template-columns:minmax(0,5fr) minmax(0,7fr);padding:72px 22px 0;gap:40px;align-items:start}
+  .foot{padding:48px 22px 28px}
+  .toast{bottom:28px}
+  .truck{bottom:10px}
 }
+@media (min-width:1000px){ .hook{grid-column:2/span 3} .h5,.h6{display:block} }
+@media (min-width:1360px){ .hook{grid-column:3/span 4} .h7,.h8{display:block} }
+
+/* ============ 1 · 日曆 tear-off wall calendar ============ */
+html[data-style="cal"]{--paper:#fff;--ink:#141414;--soft:#4a4a4a;--line:#cfcfcf;--g:#0a7d3b;--r:#d7261e;--acc:#d7261e;--focus:#141414;--gap:1px}
+html[data-style="cal"] .bar{background:#fff;border-bottom:3px solid var(--g)}
+html[data-style="cal"] .mark{font-family:"Anton",sans-serif;text-transform:uppercase;letter-spacing:.01em;color:var(--g);font-size:24px}
+html[data-style="cal"] .bar-meta{color:var(--soft)}
+html[data-style="cal"] .luma,html[data-style="cal"] .bar .go{background:var(--r);color:#fff;font-family:var(--hei);font-weight:900}
+html[data-style="cal"] .luma:hover,html[data-style="cal"] .bar .go:hover{background:#141414}
+html[data-style="cal"] .hero,html[data-style="cal"] .grp,html[data-style="cal"] .projs{background:#141414}
+
+/* the offer is the top page of the block: its "date" is 四, Thursday */
+html[data-style="cal"] .hook{background:#fff;gap:0}
+html[data-style="cal"] .h-band{display:flex;justify-content:space-between;align-items:center;background:var(--g);color:#fff;padding:17px 16px 9px;font:700 13px/1 var(--hei);letter-spacing:.08em;
+  -webkit-mask:radial-gradient(circle at 50% 0,#0000 5px,#000 5.5px) 0 0/22px 100%;mask:radial-gradient(circle at 50% 0,#0000 5px,#000 5.5px) 0 0/22px 100%}
+html[data-style="cal"] .h-day{display:flex;align-items:center;gap:14px;padding:6px 16px 0;color:var(--g)}
+html[data-style="cal"] .h-day b{font:900 clamp(104px,31vw,132px)/1.02 var(--ming);cursor:pointer;user-select:none;-webkit-user-select:none}
+html[data-style="cal"] .h-day span{display:block;font:900 17px/1.35 var(--ming);color:var(--ink)}
+html[data-style="cal"] .h-day span+span{margin-top:8px;font:500 14px/1.4 var(--hei);color:var(--soft)}
+html[data-style="cal"] .h-body{padding:8px 16px 0}
+html[data-style="cal"] .hook h1{font:900 clamp(25px,6.9vw,30px)/1.2 var(--hei);letter-spacing:-.01em}
+html[data-style="cal"] .hook .zh{font:900 18px/1.5 var(--ming);color:var(--g)}
+html[data-style="cal"] .h-yiji{display:grid;grid-template-columns:1fr 1fr;margin-top:14px;border-top:2px solid var(--g);border-bottom:2px solid var(--g)}
+html[data-style="cal"] .h-yiji p{padding:8px 10px 9px 0;display:grid;grid-template-columns:auto 1fr;gap:10px;align-items:center;font:500 14px/1.45 var(--hei)}
+html[data-style="cal"] .h-yiji p+p{border-left:1px solid var(--g);padding-left:10px}
+html[data-style="cal"] .h-yiji b{font:900 34px/1 var(--ming);color:var(--r)}
+html[data-style="cal"] .h-act{padding:16px 16px 14px;margin-top:auto}
+html[data-style="cal"] .hook small{color:var(--soft)}
+html[data-style="cal"] .h-ad{display:block;text-align:center;border-top:1px solid var(--g);padding:7px 8px;font:900 13px/1 var(--ming);letter-spacing:.3em;color:var(--g)}
+html[data-style="cal"] .hook::after{content:"";height:10px;background:linear-gradient(#c9c9c9,#c9c9c9) 0 2px/100% 1px no-repeat,linear-gradient(#c9c9c9,#c9c9c9) 0 5px/100% 1px no-repeat,linear-gradient(#c9c9c9,#c9c9c9) 0 8px/100% 1px no-repeat,#fff}
+/* the changing line is the top page: it tears off and the next one is already underneath */
+html[data-style="cal"] .rl{background:#fff}
+html[data-style="cal"] .rl.out{animation:fadeout .35s ease forwards}
+html[data-style="cal"] .rl.in{animation:fadein .35s ease}
+@keyframes fadein{from{opacity:0}}
+
+/* one page per Thursday */
+html[data-style="cal"] .day{background:#fff;color:var(--g);text-align:center;transition:background .2s var(--ease)}
+html[data-style="cal"] .day:hover,html[data-style="cal"] .day:focus-visible{background:#eef6f0}
+html[data-style="cal"] .d-top{display:block;background:var(--g);color:#fff;font:700 11px/1 var(--hei);letter-spacing:.06em;padding:9px 2px 6px;white-space:nowrap;
+  -webkit-mask:radial-gradient(circle at 50% 0,#0000 3px,#000 3.5px) 0 0/14px 100%;mask:radial-gradient(circle at 50% 0,#0000 3px,#000 3.5px) 0 0/14px 100%}
+html[data-style="cal"] .d-wk{display:block;font:400 13px/1 "Anton",sans-serif;letter-spacing:.2em;color:var(--ink);padding-top:7px}
+html[data-style="cal"] .d-num{display:block;font:400 clamp(78px,25vw,104px)/.98 "Anton",sans-serif}
+html[data-style="cal"] .d-zwk{display:block;font:900 15px/1.25 var(--ming);color:var(--ink)}
+html[data-style="cal"] .d-lunar{display:block;font:500 12px/1.3 var(--hei);color:var(--soft)}
+html[data-style="cal"] .d-yi{display:block;margin-top:auto;padding:5px 5px 6px;border-top:1px solid var(--g);font:500 12px/1.5 var(--hei);color:var(--ink);text-align:left}
+html[data-style="cal"] .d-yi b{color:var(--r);font:900 12px/1 var(--ming)}
+
+html[data-style="cal"] .say{background:#fff}
+html[data-style="cal"] .say h3,html[data-style="cal"] .made h2,html[data-style="cal"] .door h3,html[data-style="cal"] .proj-ask h3{font:900 clamp(24px,6.6vw,30px)/1.22 var(--hei);letter-spacing:-.01em}
+html[data-style="cal"] .say .t{font:400 1.18em/1 "Anton",sans-serif;color:var(--r);letter-spacing:.01em;margin-right:.15em}
+html[data-style="cal"] .say .zh{font:900 16px/1.5 var(--ming);color:var(--g)}
+html[data-style="cal"] .say.ink{background:var(--r);color:#fff}
+html[data-style="cal"] .say.ink cite{color:#fff}
+html[data-style="cal"] .joinfill{background:var(--g);color:#fff;flex-direction:row;align-items:center;transition:background .18s var(--ease)}
+html[data-style="cal"] .joinfill:hover{background:var(--r)}
+html[data-style="cal"] .joinfill b{font:900 clamp(26px,7vw,34px)/1.1 var(--hei)}
+html[data-style="cal"] .joinfill span{font:900 17px/1.4 var(--ming)}
+html[data-style="cal"] .made{border-top:5px double var(--r);margin-top:30px}
+html[data-style="cal"] .made h2,html[data-style="cal"] .made .zh{color:var(--r)}
+html[data-style="cal"] .made .zh{font:900 15px/1 var(--ming)}
+html[data-style="cal"] .proj,html[data-style="cal"] .proj-ask{background:#fff}
+html[data-style="cal"] .proj b{font:900 20px/1.15 var(--hei)}
+html[data-style="cal"] .proj .p-h{color:var(--r)}
+html[data-style="cal"] .proj-ask .zh{font:900 15px/1.4 var(--ming);color:var(--g);margin-top:8px}
+html[data-style="cal"] .facts{border-top:2px solid var(--g)}
+html[data-style="cal"] .facts li{border-bottom:1px solid var(--line)}
+html[data-style="cal"] .cal{border:1px solid var(--ink)}
+html[data-style="cal"] .foot{color:var(--soft)}
+html[data-style="cal"] .pin{background:#fff;border-top:1px solid var(--line)}
+html[data-style="cal"] .toast{background:#fff;color:var(--r);border:2px solid var(--r);font:900 17px/1.3 var(--ming)}
+html[data-style="cal"] .fa{width:46px;height:60px;background:#fff;border-top:9px solid var(--g);box-shadow:0 0 0 1px #cfcfcf;font:900 30px/1 var(--ming);color:var(--r)}
+
+@media (min-width:700px){
+  html[data-style="cal"] .h-band{padding:20px 26px 11px;font-size:15px}
+  html[data-style="cal"] .h-day{padding:8px 26px 0;gap:22px}
+  html[data-style="cal"] .h-day b{font-size:clamp(120px,12vw,190px)}
+  html[data-style="cal"] .h-day span{font-size:20px}
+  html[data-style="cal"] .h-day span+span{font-size:16px}
+  html[data-style="cal"] .h-body{padding:6px 26px 0}
+  html[data-style="cal"] .hook h1{font-size:clamp(26px,2.5vw,38px)}
+  html[data-style="cal"] .h-act{padding:20px 26px 18px}
+  html[data-style="cal"] .d-num{font-size:clamp(96px,9.6vw,150px)}
+  html[data-style="cal"] .d-wk{font-size:15px}
+  html[data-style="cal"] .d-yi{font-size:13px;padding:7px 8px 8px}
+  html[data-style="cal"] .d-lunar{font-size:13px}
+  html[data-style="cal"] .say h3{font-size:clamp(24px,2.1vw,32px)}
+  html[data-style="cal"] .proj b{font-size:18px}
+}
+
+/* ============ motion: everything moves like the object it is ============ */
+.rot{cursor:pointer}
+.tile{transition:transform .2s var(--ease)}
+.tile:active{transform:scale(.965)}
+.tile img,.tile video{transition:transform .8s var(--ease),opacity .25s linear}
+.tile:hover img,.tile:hover video{transform:scale(1.05)}
+.luma svg,.bar .go svg,.joinfill svg{transition:transform .4s cubic-bezier(.34,1.56,.64,1)}
+.luma:hover svg,.bar .go:hover svg,.joinfill:hover svg{transform:translateX(6px)}
+.luma:active,.bar .go:active{transform:translateY(2px) scale(.985)}
+.proj img{transition:transform .45s cubic-bezier(.34,1.56,.64,1),box-shadow .3s var(--ease)}
+.proj:hover img{transform:translateY(-5px) rotate(-2deg);box-shadow:0 0 0 1px rgba(0,0,0,.14),0 14px 14px -9px rgba(0,0,0,.45)}
+.proj:active img{transform:scale(.93)}
+/* a clip opens out of the tile you touched */
+.viewer.open{animation:dim .3s ease-out}
+.viewer.open .stage{animation:pick .45s cubic-bezier(.2,.9,.25,1.06)}
+@keyframes dim{from{background:rgba(11,11,12,0)}}
+@keyframes pick{from{transform:scale(.16);opacity:.3}}
+.truck .tb,.truck .tc{animation:bob .26s ease-in-out infinite alternate}
+.truck .tc{animation-delay:.09s}
+@keyframes bob{to{transform:translateY(-2px)}}
+/* what lands where you press Join */
+.stamp{position:fixed;z-index:58;pointer-events:none;translate:-50% -50%;display:grid;place-items:center}
+@keyframes fadeout{to{opacity:0}}
+
+/* calendar: a rubber seal */
+html[data-style="cal"] .stamp{width:78px;height:78px;border:4px solid var(--r);border-radius:50%;color:var(--r);font:900 42px/1 var(--ming);mix-blend-mode:multiply;animation:seal 1.7s forwards}
+html[data-style="cal"] .stamp::after{content:"";position:absolute;inset:4px;border:1.5px solid var(--r);border-radius:50%}
+@keyframes seal{0%{transform:scale(2.6) rotate(-24deg);opacity:0}11%{transform:scale(.88) rotate(-11deg);opacity:1}18%{transform:scale(1) rotate(-11deg)}78%{transform:scale(1) rotate(-11deg);opacity:.92}100%{transform:scale(1) rotate(-11deg);opacity:0}}
+
 @media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
-  .ye-lantern{animation:none!important}
+  .tile video{display:none}
+  .bars i.now b{animation:none;width:100%}
+  *{transition-duration:.01ms!important;animation-duration:.01ms!important}
 }
 </style>
 </head>
 <body>
-<a class="skip-link" href="#join">Skip to sign-up</a>
 
-<div class="ye-page">
-  <div class="ye-backdrop" aria-hidden="true"></div>
+<header class="bar">
+  <a class="mark" href="#top">hackapei</a>
+  <span class="bar-meta">Thursdays · Taipei</span>
+  <a class="go" href="#next">Join Us! <svg width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10h12M11 5l5 5-5 5"/></svg></a>
+</header>
 
-  <nav class="nav" aria-label="Primary">
-    <ul class="nav-list">
-      <li><a href="#" aria-current="page">Home</a></li>
-      <li><a href="#join">Join Us</a></li>
-      <li><a href="#schedule">Schedule</a></li>
-      <li><a href="#faq">FAQ</a></li>
-    </ul>
-  </nav>
-
-  <main class="ye-main">
-
-    <!-- ============ HERO ============ -->
-    <header class="ye-hero heroC">
-      <div class="ye-lanterns" aria-hidden="true">
-        <span class="ye-lantern"></span><span class="ye-lantern"></span><span class="ye-lantern"></span><span class="ye-lantern"></span>
-        <span class="ye-lantern"></span><span class="ye-lantern"></span><span class="ye-lantern"></span><span class="ye-lantern"></span>
-        <span class="ye-lantern"></span><span class="ye-lantern"></span><span class="ye-lantern"></span><span class="ye-lantern"></span>
-        <span class="ye-lantern"></span><span class="ye-lantern"></span><span class="ye-lantern"></span><span class="ye-lantern"></span>
-      </div>
-      <svg class="ye-101" viewBox="0 0 220 380" fill="none" aria-hidden="true">
-        <path d="M110 4 V40" stroke="#ffb23e" stroke-width="2"/>
-        <rect x="98" y="40" width="24" height="22" stroke="#ff5c82" stroke-width="1.5"/>
-        <g stroke="#ff5c82" stroke-width="1.5">
-          <path d="M78 62h64l-8 32h-48z"/>
-          <path d="M78 94h64l-8 32h-48z"/>
-          <path d="M78 126h64l-8 32h-48z"/>
-          <path d="M78 158h64l-8 32h-48z"/>
-          <path d="M78 190h64l-8 32h-48z"/>
-          <path d="M78 222h64l-8 32h-48z"/>
-          <path d="M78 254h64l-8 32h-48z"/>
-          <path d="M78 286h64l-8 32h-48z"/>
-        </g>
-        <path d="M70 318 H150 L160 380 H60 Z" stroke="#ffb23e" stroke-width="1.5"/>
-      </svg>
-      <div class="ye-hero-inner">
-        <h1 class="wordmark ye-mark">HACKAPEI</h1>
-        <p class="ye-emoji" aria-hidden="true">🏮 🧋 🥟 💻 🍻</p>
-        <p class="ye-lead">We're a community-run group of <strong>builders shipping our own projects</strong> — chasing users, revenue, or that <strong>first dollar</strong>. We meet every Thursday in <strong>Taipei</strong> to co-work, demo, and trade real feedback with other builders.</p>
-        <p class="ye-est">Taipei 🇹🇼&nbsp;&nbsp;·&nbsp;&nbsp;Part of <a class="link" href="https://hacka.network" target="_blank" rel="noopener noreferrer">HACKA* NETWORK</a></p>
-        <div class="ye-cta-row">
-          <a class="btn btn--primary btn--lg" href="#join">Join a Thursday</a>
-          <a class="btn btn--secondary btn--lg" href="#faq">Read the FAQ</a>
-        </div>
-      </div>
-    </header>
-
-    <!-- ============ JOIN US ============ -->
-    <section class="ye-section" id="join" aria-labelledby="join-title">
-      <div class="ye-join-head">
-        <h2 class="wordmark wordmark--md" id="join-title">Join Us</h2>
-      </div>
-      <p class="ye-body">Come if you're <strong>building your own project</strong> and want to ship alongside other builders.</p>
-      <div class="ye-cal" id="events">
-        <iframe title="Upcoming Hackapei Thursdays on Luma" src="https://lu.ma/embed/calendar/cal-DYr47d6uKnVHTDx/events?lt=dark" loading="lazy" allowfullscreen></iframe>
-      </div>
-      <div class="ye-cal-foot">
-        <span class="ye-cal-note">New event every Thursday · live from our Luma calendar</span>
-        <a class="btn btn--secondary btn--sm" href="https://luma.com/hackapei" target="_blank" rel="noopener noreferrer">Subscribe on Luma</a>
-      </div>
-    </section>
-
-    <!-- ============ A TYPICAL THURSDAY ============ -->
-    <section class="ye-section" id="schedule" aria-labelledby="schedule-title">
-      <div class="ye-join-head">
-        <h2 class="wordmark wordmark--md" id="schedule-title">A Typical Thursday</h2>
-      </div>
-      <p class="ye-body" style="margin-bottom:var(--space-2)"><strong>The deal:</strong> commit to a goal in the morning, demo the result in the afternoon — stuck counts too.</p>
-      <div class="ye-schedule">
-        <div class="sched-item"><span class="sched-time">10:00 AM</span><span class="sched-dash" aria-hidden="true">–</span><span class="sched-label">Intros</span><span class="sched-note">(quick intro + what you'll build today)</span></div>
-        <div class="sched-item"><span class="sched-time">1:00 PM</span><span class="sched-dash" aria-hidden="true">–</span><span class="sched-label">Lunch together</span><span class="sched-note">(optional)</span></div>
-        <div class="sched-item"><span class="sched-time">5:15 PM</span><span class="sched-dash" aria-hidden="true">–</span><span class="sched-label">Demos</span><span class="sched-note">(demo your progress for the day, and get feedback)</span></div>
-        <div class="sched-item"><span class="sched-time">6:00 PM</span><span class="sched-dash" aria-hidden="true">–</span><span class="sched-label">Drinks or food nearby&nbsp;🍻🧋</span><span class="sched-note">(optional)</span></div>
-      </div>
-      <p class="ye-body" style="margin:0">We rotate between co-working spots around <strong>Taipei</strong>, so the venue — and sometimes the hours — vary week to week. The exact details are shared in the main group once you're approved.</p>
-    </section>
-
-    <!-- ============ FAQ ============ -->
-    <section class="ye-section" id="faq" aria-labelledby="faq-title">
-      <div class="ye-join-head">
-        <h2 class="wordmark wordmark--md" id="faq-title">FAQ</h2>
-      </div>
-      <div class="ye-faq">
-        <details class="ye-faq-item" open>
-          <summary><span class="ye-faq-sign" aria-hidden="true"></span><span>Do I have to be a hardcore coder?</span></summary>
-          <div class="ye-faq-a"><div class="ye-faq-a-inner">Nope — but you do need to be <strong>building your own project</strong> and actively pushing it toward users or revenue. Designers, hardware hackers, indie founders all welcome — just come ready to <strong>do the work</strong> on your own thing. Not the right fit if you're here to network, or doing agency / freelance / client work.</div></div>
-        </details>
-        <details class="ye-faq-item" open>
-          <summary><span class="ye-faq-sign" aria-hidden="true"></span><span>Where exactly do you meet?</span></summary>
-          <div class="ye-faq-a"><div class="ye-faq-a-inner">We find a <strong>calm space to focus</strong> — usually a co-working spot around <strong>Da'an / Xinyi or Ximen</strong>, a short walk from the MRT, where everyone grabs a day pass so we can actually be productive. The venue rotates week to week — you'll get the exact address <strong>once you're approved</strong>.</div></div>
-        </details>
-        <details class="ye-faq-item" open>
-          <summary><span class="ye-faq-sign" aria-hidden="true"></span><span>How much does it cost?</span></summary>
-          <div class="ye-faq-a"><div class="ye-faq-a-inner">Free. You cover your own day pass, coffee and lunch.</div></div>
-        </details>
-        <details class="ye-faq-item" open>
-          <summary><span class="ye-faq-sign" aria-hidden="true"></span><span>What do I actually get out of it?</span></summary>
-          <div class="ye-faq-a"><div class="ye-faq-a-inner"><strong>Honest feedback from other builders</strong>, people to think through problems with, and the accountability of demoing what you shipped that day. Everyone's heads-down on their own project — chasing users, revenue, or that first dollar — so the room actually gets what you're working on.</div></div>
-        </details>
-        <details class="ye-faq-item" open>
-          <summary><span class="ye-faq-sign" aria-hidden="true"></span><span>How do I actually get in?</span></summary>
-          <div class="ye-faq-a"><div class="ye-faq-a-inner">Hit <strong>Request to Join</strong> on the <a class="link" href="#join">event above</a> and tell us what you're working on. We're <strong>invite-first</strong> — once you're approved, you'll get everything you need for Thursday.</div></div>
-        </details>
-      </div>
-    </section>
-
-  </main>
-
-  <!-- ============ FOOTER ============ -->
-  <footer class="ye-footer">
-    <div class="ye-foot-row">
-      <span class="wordmark wordmark--sm">HACKAPEI<span aria-hidden="true">*</span></span>
-    </div>
-    <p class="ye-foot-fine">Taipei 🇹🇼 · part of the Hacka* network · made by builders, for builders · hosted by <a class="link" href="https://erickhun.com/about" target="_blank" rel="noopener noreferrer">Eric</a></p>
-  </footer>
+<main id="top">
+<!-- Plain text for crawlers and link previews that do not run scripts. The script below replaces it with the full page; keep the two in step. -->
+<div class="plain">
+  <h1>Building is the easy part now. Thursdays are for getting users and getting paid.</h1>
+  <p>Every Thursday in Taipei, 10:00 to 17:30. Builders work on their own products and help each other sell.</p>
+  <p lang="zh-Hant">做出來不難了。每週四在台北，一起找用戶、一起賺錢。</p>
+  <p><a href="https://luma.com/hackapei">Join Us! See the next Thursdays on Luma</a></p>
+  <h2>What a Thursday looks like</h2>
+  <h3>10:00. Everyone says one thing they will get done today.</h3>
+  <p>One minute each, standing in a circle. No deck. “I’m picking an idea today” counts.</p>
+  <h3>All day. Your own product, next to people stuck on the same thing.</h3>
+  <p>Building stopped being the hard part. Most desks are on what comes after: who uses it, what to charge, how to ask.</p>
+  <h3>17:00. Show what moved. Ask who would pay.</h3>
+  <p>Plug into the projector, finished or half-broken. People tell you what they would use and what they would skip.</p>
+  <h3>Who comes. Developers, designers, PMs, founders. Anyone with their own project.</h3>
+  <p>Not for client work, and not a networking event. Nothing built yet? Start it here.</p>
+  <blockquote>“Building solo is hard. We gather every Thursday in Taipei to get more ideas, more users, and especially more dollars together.”</blockquote>
+  <h2>Made by people in the room <span lang="zh-Hant">成員的作品</span></h2>
+  <ul>
+    <li><a href="https://wikimile.com">Wikimile</a>: Walk up to a real place and collect its Wikipedia card. A walking game for iPhone.</li>
+    <li><a href="https://www.renmory.com/en">Renmory</a>: A wedding quiz game. Guests scan a code and play in the browser.</li>
+    <li><a href="https://styladay.app/">StylaDay</a>: An outfit diary for iPhone: every fit you wore, your wardrobe, your wear stats.</li>
+    <li><a href="https://roycomputing.com/">RoyComputing</a>: Computers for your AI agents, so they stop running on your laptop.</li>
+    <li><a href="https://pockettaiwan.app/">Pocket Taiwan</a>: Taiwan Mandarin for everyday situations, with audio and pinyin.</li>
+    <li><a href="https://estatemate.io/en/">EstateMate</a>: The finances of a property portfolio in one place: rents, loans, documents.</li>
+    <li><a href="https://nextmatch.lol/">nextmatch.lol</a>: The schedule for every LoL esports league. Unofficial.</li>
+  </ul>
+  <p>Yours next. Bring what you are building on a Thursday. The people behind these sit at the same tables.</p>
+  <h2>Next Thursdays</h2>
+  <ul>
+    <li>When: every Thursday, 10:00 to 17:30</li>
+    <li>Where: Taipei. Luma shows the address once you register</li>
+    <li>Cost: free to register</li>
+    <li>Bring: your own project, and one thing to get done</li>
+  </ul>
+  <p>Hackapei · Taipei · part of the Hacka* network</p>
 </div>
+</main>
+
+<div class="pin"><a class="luma" href="#next">Join Us! <svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10h12M11 5l5 5-5 5"/></svg></a></div>
+
+<div class="viewer" id="viewer" role="dialog" aria-modal="true" aria-label="Clips from one Thursday">
+  <div class="stage">
+    <div class="bars" id="v-bars"></div>
+    <div class="v-top"><span id="v-date"></span><span class="v-btns"><button id="v-pause" aria-pressed="false">Pause</button><button id="v-close" aria-label="Close"><svg width="22" height="22" viewBox="0 0 22 22" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M5 5l12 12M17 5L5 17"/></svg></button></span></div>
+    <video id="v-video" muted playsinline></video>
+    <button class="v-hit v-prev" id="v-prev" aria-label="Previous clip"></button>
+    <button class="v-hit v-next" id="v-next" aria-label="Next clip"></button>
+    <div class="v-cta"><a class="luma" href="#next" id="v-go">Join Us! <svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10h12M11 5l5 5-5 5"/></svg></a></div>
+  </div>
+</div>
+
+<script>
+(function(){
+  'use strict';
+  var A = 'media/roll/';
+  var ARROW = '<svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10h12M11 5l5 5-5 5"/></svg>';
+  var LUMA = 'https://luma.com/hackapei';
+  var EMBED = 'https://lu.ma/embed/calendar/cal-DYr47d6uKnVHTDx/events?lt=light';
+  var JOIN = ' href="#next"', OUT = ' href="' + LUMA + '" target="_blank" rel="noopener"';
+  function nb(){ return [].map.call(arguments, function(t){ return '<span class="nb">' + t + '</span>'; }).join(''); }
+
+  var hero = ['185','029','159','applause','cowork','intros','215','237'];
+  var OLD = {applause:1,cowork:1,intros:1};
+  function src(id, ext){ return OLD[id] ? 'media/' + id + (ext === 'jpg' ? '-poster.webp' : '.mp4') : A + id + '.' + (ext === 'jpg' ? 'webp' : ext); }
+
+  var days = [
+    {d:'Thu 26 Nov', y:2026, m:11, n:26, clips:['183','184','181']},
+    {d:'Thu 12 Nov', y:2026, m:11, n:12, clips:['003','162','158','169','005'],
+      say:{t:'10:00', h:'Everyone says one thing they will get done today.', p:'One minute each, standing in a circle. No deck. “I’m picking an idea today” counts.', z:'十點：' + nb('每個人說一件', '今天要完成的事。')}},
+    {d:'Thu 17 Sep', y:2026, m:9, n:17, clips:['194','203','213','196','209','193','229'],
+      say:{t:'All day', h:'Your own product, next to people stuck on the same thing.', p:'Building stopped being the hard part. Most desks are on what comes after: who uses it, what to charge, how to ask.', z:'整天：' + nb('做自己的產品，', '旁邊都是', '卡在同一關的人。')}},
+    {d:'Thu 10 Sep', y:2026, m:9, n:10, clips:['248','241','250','249','247'],
+      say:{t:'17:00', h:'Show what moved. Ask who would pay.', p:'Plug into the projector, finished or half-broken. People tell you what they would use and what they would skip.', z:'五點：' + nb('Demo 今天的進度，', '問問誰願意付錢。')}},
+    {d:'Thu 3 Sep', y:2026, m:9, n:3, clips:['068','072','073','076','066']},
+    {d:'Thu 20 Aug', y:2026, m:8, n:20, clips:['006','016','023','027','035','042','043','046','047'],
+      quote:{h:'“Building solo is hard. We gather every Thursday in Taipei to get more ideas, more users, and especially more dollars together.”'}},
+    {d:'Thu 13 Aug', y:2026, m:8, n:13, clips:['077','078','079','082','088','094','098','106']},
+    {d:'Thu 6 Aug', y:2026, m:8, n:6, clips:['111','113','118','126','127','132','134'],
+      say:{t:'Who comes', h:'Developers, designers, PMs, founders. Anyone with their own project.', p:'Not for client work, and not a networking event. Nothing built yet? Start it here.', z:nb('帶著自己的專案來。', '還沒開始？', '就從這裡開始。')}}
+  ];
+
+  var projects = [
+    {n:'Wikimile', u:'https://wikimile.com', h:'wikimile.com', i:'wikimile', d:'Walk up to a real place and collect its Wikipedia card. A walking game for iPhone.'},
+    {n:'Renmory', u:'https://www.renmory.com/en', h:'renmory.com', i:'renmory', d:'A wedding quiz game. Guests scan a code and play in the browser.'},
+    {n:'StylaDay', u:'https://styladay.app/', h:'styladay.app', i:'styladay', d:'An outfit diary for iPhone: every fit you wore, your wardrobe, your wear stats.'},
+    {n:'RoyComputing', u:'https://roycomputing.com/', h:'roycomputing.com', i:'roy', d:'Computers for your AI agents, so they stop running on your laptop.'},
+    {n:'Pocket Taiwan', u:'https://pockettaiwan.app/', h:'pockettaiwan.app', i:'pocket', d:'Taiwan Mandarin for everyday situations, with audio and pinyin.'},
+    {n:'EstateMate', u:'https://estatemate.io/en/', h:'estatemate.io', i:'estate', d:'The finances of a property portfolio in one place: rents, loans, documents.'},
+    {n:'nextmatch.lol', u:'https://nextmatch.lol/', h:'nextmatch.lol', i:'nextmatch', d:'The schedule for every LoL esports league. Unofficial.'}
+  ];
+
+  var MON = {8:'Aug', 9:'Sep', 11:'Nov'};
+  /* the end of the headline changes; the first line is the one screen readers and reduced motion get */
+  var ROT = ['getting users and getting paid.', 'finding people who will use it.', 'asking who would pay.', 'saying your price out loud.', 'showing it at 17:00.', 'doing the hard part together.'];
+  /* real almanac terms first (開市 open for business, 納財 take in money), then ours */
+  var YI = ['開市、納財', '會友、Demo', '交易、開口報價', '出行、私訊陌生人', '立券、改定價', '求教、問隔壁桌', '開工、說出目標', '求財、賺到第一塊錢'];
+  var JI = ['單打獨鬥', '只寫程式', '不敢收錢', '拖延上線', '閉門造車', '空想', '悶著頭做', '等到完美'];
+  var LD = ['', '初一','初二','初三','初四','初五','初六','初七','初八','初九','初十','十一','十二','十三','十四','十五','十六','十七','十八','十九','二十','廿一','廿二','廿三','廿四','廿五','廿六','廿七','廿八','廿九','三十'];
+  function lunar(y, m, d){
+    try {
+      var parts = new Intl.DateTimeFormat('zh-TW-u-ca-chinese', {month: 'long', day: 'numeric'}).formatToParts(new Date(y, m - 1, d, 12));
+      var mm = '', dd = 0;
+      parts.forEach(function(p){ if (p.type === 'month') mm = p.value; if (p.type === 'day') dd = parseInt(p.value, 10); });
+      return mm && LD[dd] ? '農曆' + mm + LD[dd] : '';
+    } catch (e) { return ''; }
+  }
+
+  function tile(id, day, idx){
+    return '<button class="tile' + (day < 0 ? ' h' + (idx + 1) : '') + '" data-day="' + day + '" data-i="' + idx + '" aria-label="Play clips from ' + (day < 0 ? 'Hackapei' : days[day].d + ' ' + days[day].y) + '">' +
+      '<img src="' + src(id, 'jpg') + '" alt=""' + (day < 0 ? '' : ' loading="lazy"') + ' decoding="async">' +
+      '<video muted loop playsinline preload="none" data-src="' + src(id, 'mp4') + '"></video>' + '</button>';
+  }
+
+  /* first screen: clips on both sides of the offer */
+  var html = '<div class="hero">';
+  hero.forEach(function(id, i){ html += tile(id, -1, i); });
+  html += '<section class="hook">' +
+    '<div class="h-band" lang="zh-Hant"><span>中華民國115年　歲次丙午</span><span>每週四</span></div>' +
+    '<div class="h-day" lang="zh-Hant"><b data-egg="fa" aria-hidden="true">四</b><div><span>星期四<br>THURSDAY</span><span>10:00 – 17:30<br>台北 Taipei</span></div></div>' +
+    '<div class="h-body">' +
+    '<h1>Building is the easy part now. Thursdays are for <span class="rot" aria-hidden="true">' +
+    ROT.map(function(t, i){ return '<span class="rl' + (i ? '' : ' on') + '">' + t + '</span>'; }).join('') + '</span><span class="vh">' + ROT[0] + '</span></h1>' +
+    '<p class="sub">Every Thursday in Taipei, 10:00 to 17:30. Builders work on their own products and help each other sell.</p>' +
+    '<p class="zh" lang="zh-Hant">' + nb('做出來不難了。', '每週四在台北，', '一起找用戶、', '一起賺錢。') + '</p>' +
+    '<div class="h-yiji" lang="zh-Hant"><p><b>宜</b><span>' + nb('開市、', '納財、', '會友、', '找用戶') + '</span></p><p><b>忌</b><span>' + nb('單打獨鬥、', '只寫程式、', '等到完美') + '</span></p></div></div>' +
+    '<div class="h-act"><a class="luma"' + JOIN + '>Join Us! ' + ARROW + '</a><small>Free to register on Luma.</small></div>' +
+    '<span class="h-ad" lang="zh-Hant" aria-hidden="true">HACKAPEI 台北 敬贈</span></section></div>';
+
+  /* one wrapping row per Thursday: the date page first, the clips, then words that fill what is left */
+  days.forEach(function(day, di){
+    var up = MON[day.m].toUpperCase();
+    html += '<div class="grp roll">' +
+      '<div class="day" role="button" tabindex="0" data-day="' + di + '" aria-label="Play clips from ' + day.d + ' ' + day.y + '">' +
+      '<span class="d-top">' + (day.y - 1911) + '年' + day.m + '月 ' + up + '</span>' +
+      '<span class="d-wk">THU</span><span class="d-num">' + day.n + '</span>' +
+      '<span class="d-zwk" lang="zh-Hant">星期四</span><span class="d-lunar" lang="zh-Hant">' + lunar(day.y, day.m, day.n) + '</span>' +
+      '<span class="d-yi" lang="zh-Hant"><b>宜</b> ' + YI[di] + '<br><b>忌</b> ' + JI[di] + '</span></div>';
+    day.clips.forEach(function(id, i){ html += tile(id, di, i); });
+    if (day.say) html += '<div class="say"><h3><span class="t">' + day.say.t + '.</span> ' + day.say.h + '</h3><p>' + day.say.p + '</p><p class="zh" lang="zh-Hant">' + day.say.z + '</p></div>';
+    else if (day.quote) html += '<blockquote class="say ink"><h3>' + day.quote.h + '</h3></blockquote>';
+    else html += '<a class="say joinfill"' + JOIN + '><b>Join Us! ' + ARROW + '</b><span lang="zh-Hant">下週四見</span></a>';
+    html += '</div>';
+  });
+
+  html += '<div class="tail"><div class="made"><h2>Made by people in the room</h2><span class="zh" lang="zh-Hant">成員的作品</span></div><div class="projs roll">';
+  projects.forEach(function(q){
+    html += '<a class="proj" href="' + q.u + '" target="_blank" rel="noopener"><img src="media/projects/' + q.i + '.png" alt="" width="256" height="256" loading="lazy">' +
+      '<span class="p-txt"><b>' + q.n + '</b><span class="p-d">' + q.d + '</span></span><span class="p-h">' + q.h + ' ' + ARROW + '</span></a>';
+  });
+  html += '<div class="proj-ask"><h3>Yours next.</h3><p>Bring what you are building on a Thursday. The people behind these sit at the same tables.</p><p class="zh" lang="zh-Hant">下一個換你。</p></div></div>' +
+    '<section class="door" id="next"><div><h3>Next Thursdays</h3>' +
+    '<ul class="facts"><li><b>When</b><span>Every Thursday, 10:00 to 17:30</span></li><li><b>Where</b><span>Taipei. Luma shows the address once you register</span></li><li><b>Cost</b><span>Free to register</span></li><li><b>Bring</b><span>Your own project, and one thing to get done</span></li></ul>' +
+    '<a class="luma"' + OUT + '>Join Us! ' + ARROW + '</a></div>' +
+    '<div class="cal"><iframe title="Upcoming Hackapei Thursdays on Luma" loading="lazy" src="' + EMBED + '" allowfullscreen></iframe></div></section>' +
+    '<p class="foot">Hackapei · <button type="button" data-egg="truck">Taipei</button> · part of the Hacka* network</p></div>';
+
+  var main = document.getElementById('top');
+  main.innerHTML = html;
+
+  /* the clips around the headline all play; in each Thursday row a few play at a time and hand over to their neighbours.
+     The clip under the pointer always plays. Posters only for reduced motion, data saver and very slow connections. */
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var net = navigator.connection || {}, saver = !!net.saveData || /2g/.test(net.effectiveType || '');
+  var wide = window.matchMedia('(min-width:700px)');
+  if (!reduce && !saver && 'IntersectionObserver' in window) {
+    var tiles = [].slice.call(document.querySelectorAll('.tile')), rows = [].slice.call(document.querySelectorAll('.grp'));
+    var sync = function(t){
+      var v = t.querySelector('video');
+      if (t._in && (t._on || t._hot || t.dataset.day === '-1')) {
+        if (!v.getAttribute('src')) v.src = v.dataset.src;
+        var p = v.play();
+        if (p && p.then) p.then(function(){ t.classList.add('playing'); }).catch(function(){});
+      } else if (t._in) {
+        v.pause();
+      } else {
+        v.pause(); t.classList.remove('playing');
+        if (v.getAttribute('src')) { v.removeAttribute('src'); v.load(); }   /* let go of clips that scrolled away */
+      }
+    };
+    var turn = function(step){
+      var n = wide.matches ? 3 : 2;
+      rows.forEach(function(r){
+        var seen = [].filter.call(r.querySelectorAll('.tile'), function(t){ return t._in; });
+        if (step) r._k = (r._k || 0) + 1;
+        [].forEach.call(r.querySelectorAll('.tile'), function(t){ t._on = false; });
+        for (var q = 0; q < Math.min(n, seen.length); q++) seen[((r._k || 0) + q) % seen.length]._on = true;
+        [].forEach.call(r.querySelectorAll('.tile'), sync);
+      });
+    };
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){ en.target._in = en.isIntersecting; sync(en.target); });
+      turn(false);
+    }, {rootMargin: '60px 0px', threshold: 0.2});
+    tiles.forEach(function(t){
+      io.observe(t);
+      t.addEventListener('pointerenter', function(ev){ if (ev.pointerType === 'mouse') { t._hot = true; sync(t); } });
+      t.addEventListener('pointerleave', function(){ if (t._hot) { t._hot = false; sync(t); } });
+    });
+    setInterval(function(){ if (!document.hidden && !document.getElementById('viewer').classList.contains('open')) turn(true); }, 2800);
+  }
+
+  /* the end of the headline changes every few seconds; ?rot=N holds line N still for checking */
+  var rls = [].slice.call(document.querySelectorAll('.rl')), ri = 0, rotT = null, hold = /[?&]rot=(\d+)/.exec(location.search);
+  function rotTo(n, anim){
+    var a = rls[ri], b = rls[n];
+    if (a === b) return;
+    rls.forEach(function(x){ x.classList.remove('on', 'out', 'in'); });
+    b.classList.add('on');
+    if (anim) { a.classList.add('out'); b.classList.add('in'); setTimeout(function(){ a.classList.remove('out'); b.classList.remove('in'); }, 1400); }
+    ri = n;
+  }
+  function rotStart(){ if (rotT || reduce || hold || document.hidden) return; rotT = setInterval(function(){ rotTo((ri + 1) % rls.length, true); }, 3600); }
+  function rotStop(){ clearInterval(rotT); rotT = null; }
+  if (hold) rotTo(+hold[1] % rls.length, false);
+  document.addEventListener('visibilitychange', function(){ if (document.hidden) rotStop(); else rotStart(); });
+  rotStart();
+  document.querySelector('.rot').addEventListener('click', function(){ if (reduce) { rotTo((ri + 1) % rls.length, false); return; } rotStop(); rotTo((ri + 1) % rls.length, true); rotStart(); });
+
+  /* the Join bar appears on phones once the first Join button has scrolled away */
+  var pin = document.querySelector('.pin'), hookGo = document.querySelector('.hook .luma'), door = document.getElementById('next');
+  if ('IntersectionObserver' in window) {
+    var seen = {hook: true, door: false};
+    var pio = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){ seen[en.target === hookGo ? 'hook' : 'door'] = en.isIntersecting; });
+      pin.classList.toggle('on', !seen.hook && !seen.door);
+    });
+    pio.observe(hookGo); pio.observe(door);
+  } else { pin.classList.add('on'); }
+
+  /* hidden things */
+  var toastEl = document.createElement('div'); toastEl.className = 'toast'; toastEl.setAttribute('role', 'status'); toastEl.lang = 'zh-Hant'; document.body.appendChild(toastEl);
+  var toastT;
+  function toast(t){ toastEl.textContent = t; toastEl.classList.add('on'); clearTimeout(toastT); toastT = setTimeout(function(){ toastEl.classList.remove('on'); }, 3200); }
+  function faRain(){
+    toast('宜發財　八八八');
+    if (reduce) return;
+    for (var i = 0; i < 26; i++) {
+      var f = document.createElement('span'); f.className = 'fa'; f.textContent = '宜';
+      f.style.left = (Math.random() * 94) + 'vw';
+      f.style.setProperty('--d', (Math.random() * 1.1) + 's');
+      f.style.setProperty('--t', (2.4 + Math.random() * 1.8) + 's');
+      f.style.setProperty('--s', (0.7 + Math.random() * 0.6) + 's');
+      document.body.appendChild(f);
+      (function(n){ setTimeout(function(){ n.remove(); }, 5600); })(f);
+    }
+  }
+  function shuffle(){
+    toast('又到星期四');
+    if (reduce) return;
+    [].forEach.call(document.querySelectorAll('.roll'), function(r){ r.classList.add('shuffling'); setTimeout(function(){ r.classList.remove('shuffling'); }, 1100); });
+  }
+  function truck(){
+    toast('垃圾車來了！');
+    if (reduce) return;
+    try {
+      var AC = window.AudioContext || window.webkitAudioContext, ac = new AC(), t0 = ac.currentTime + 0.05;
+      [659.25, 622.25, 659.25, 622.25, 659.25, 493.88, 587.33, 523.25, 440].forEach(function(f, i){
+        var o = ac.createOscillator(), g = ac.createGain(), at = t0 + i * 0.24, len = i === 8 ? 0.7 : 0.22;
+        o.type = 'square'; o.frequency.value = f;
+        g.gain.setValueAtTime(0.0001, at); g.gain.linearRampToValueAtTime(0.05, at + 0.02); g.gain.exponentialRampToValueAtTime(0.0001, at + len);
+        o.connect(g); g.connect(ac.destination); o.start(at); o.stop(at + len + 0.02);
+      });
+      setTimeout(function(){ ac.close(); }, 4000);
+    } catch (e) {}
+    var k = document.createElement('div'); k.className = 'truck'; k.setAttribute('aria-hidden', 'true');
+    k.innerHTML = '<i class="tb"></i><i class="tc"></i><i class="tw w1"></i><i class="tw w2"></i>';
+    document.body.appendChild(k); setTimeout(function(){ k.remove(); }, 6800);
+  }
+  /* pressing Join leaves a red seal where you pressed */
+  function stamp(el, x, y){
+    if (reduce) return;
+    if (!x && !y) { var r = el.getBoundingClientRect(); x = r.left + r.width / 2; y = r.top + r.height / 2; }
+    var m = document.createElement('span'); m.className = 'stamp'; m.setAttribute('aria-hidden', 'true');
+    m.textContent = '宜'; m.lang = 'zh-Hant';
+    m.style.left = x + 'px'; m.style.top = y + 'px';
+    document.body.appendChild(m); setTimeout(function(){ m.remove(); }, 1800);
+  }
+  var typed = '', taps = {};
+  function multi(key, need, fn){
+    var now = Date.now(), t = taps[key] || {n: 0, at: 0};
+    t.n = now - t.at < 700 ? t.n + 1 : 1; t.at = now; taps[key] = t;
+    var n = t.n;
+    if (t.n >= need) { t.n = 0; fn(); }
+    return n;
+  }
+  document.addEventListener('keydown', function(ev){
+    if (ev.metaKey || ev.ctrlKey || ev.altKey || ev.key.length !== 1) return;
+    typed = (typed + ev.key).slice(-3);
+    if (typed === '888') { typed = ''; faRain(); }
+  });
+  document.addEventListener('click', function(ev){
+    var e = ev.target.closest('[data-egg]');
+    if (e && e.dataset.egg === 'fa') multi('fa', 3, faRain);
+    if (e && e.dataset.egg === 'truck') truck();
+    var j = ev.target.closest('.luma, .bar .go, .joinfill');
+    if (j) stamp(j, ev.clientX, ev.clientY);
+  });
+  try { console.log('%c發 Hackapei', 'font:900 28px serif;color:#0a7d3b', '\nYou opened the console, so you build things. Thursdays, Taipei, 10:00. ' + LUMA); } catch (e) {}
+
+  /* viewer */
+  var viewer = document.getElementById('viewer'), vv = document.getElementById('v-video'), bars = document.getElementById('v-bars'), vdate = document.getElementById('v-date'), vpause = document.getElementById('v-pause');
+  var list = [], pos = 0, timer = null, opener = null, paused = false;
+  function arm(){ clearTimeout(timer); if (!paused && !reduce) timer = setTimeout(function(){ show(pos + 1); }, 3000); }
+  function show(i){
+    if (i < 0) i = 0;
+    if (i >= list.length) { close(); return; }
+    pos = i;
+    bars.innerHTML = list.map(function(_, k){ return '<i class="' + (k < i ? 'done' : k === i ? 'now' : '') + '"><b></b></i>'; }).join('');
+    vv.poster = src(list[i], 'jpg');
+    vv.src = src(list[i], 'mp4');
+    vv.loop = true;
+    if (!paused) { var p = vv.play(); if (p && p.catch) p.catch(function(){}); }
+    arm();
+  }
+  function setPaused(v){
+    paused = v; viewer.classList.toggle('paused', v);
+    vpause.textContent = v ? 'Play' : 'Pause'; vpause.setAttribute('aria-pressed', v ? 'true' : 'false');
+    if (v) { clearTimeout(timer); vv.pause(); } else { var p = vv.play(); if (p && p.catch) p.catch(function(){}); arm(); }
+  }
+  function open(day, i, from){
+    opener = from;
+    list = day < 0 ? hero : days[day].clips;
+    vdate.textContent = day < 0 ? 'Hackapei · Taipei' : days[day].d + ' ' + days[day].y + ' · Taipei';
+    viewer.classList.add('open');
+    var st = viewer.querySelector('.stage'), fr = from && from.getBoundingClientRect();
+    st.style.transformOrigin = fr ? (fr.left + fr.width / 2 - st.offsetLeft) + 'px ' + (fr.top + fr.height / 2 - st.offsetTop) + 'px' : '';
+    document.body.style.overflow = 'hidden';
+    paused = false; viewer.classList.remove('paused'); vpause.textContent = 'Pause'; vpause.setAttribute('aria-pressed', 'false');
+    show(i);
+    document.getElementById('v-close').focus();
+  }
+  function close(){
+    clearTimeout(timer); vv.pause(); vv.removeAttribute('src'); vv.load();
+    viewer.classList.remove('open'); document.body.style.overflow = '';
+    if (opener) opener.focus();
+  }
+  main.addEventListener('click', function(ev){
+    var d = ev.target.closest('.day'); if (d) { open(+d.dataset.day, 0, d); return; }
+    var t = ev.target.closest('.tile'); if (t) open(+t.dataset.day, +t.dataset.i, t);
+  });
+  main.addEventListener('keydown', function(ev){
+    var d = ev.target.closest('.day'); if (!d || (ev.key !== 'Enter' && ev.key !== ' ')) return;
+    ev.preventDefault(); open(+d.dataset.day, 0, d);
+  });
+  document.getElementById('v-close').addEventListener('click', close);
+  vpause.addEventListener('click', function(){ setPaused(!paused); });
+  document.getElementById('v-next').addEventListener('click', function(){ show(pos + 1); });
+  document.getElementById('v-prev').addEventListener('click', function(){ show(pos - 1); });
+  document.getElementById('v-go').addEventListener('click', close);
+  viewer.addEventListener('click', function(ev){ if (ev.target === viewer) close(); });
+  document.addEventListener('keydown', function(ev){
+    if (!viewer.classList.contains('open')) return;
+    if (ev.key === 'Escape') close();
+    if (ev.key === 'ArrowRight') show(pos + 1);
+    if (ev.key === 'ArrowLeft') show(pos - 1);
+    if (ev.key === 'Tab') {
+      var f = [].slice.call(viewer.querySelectorAll('button, a[href]')), a = f.indexOf(document.activeElement);
+      ev.preventDefault();
+      f[(a + (ev.shiftKey ? -1 : 1) + f.length) % f.length].focus();
+    }
+  });
+})();
+</script>
 </body>
 </html>
