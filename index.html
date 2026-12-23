@@ -549,42 +549,22 @@ html[data-style="cal"] .stamp::after{content:"";position:absolute;inset:4px;bord
      The clip under the pointer always plays. Posters only for reduced motion, data saver and very slow connections. */
   var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   var net = navigator.connection || {}, saver = !!net.saveData || /2g/.test(net.effectiveType || '');
-  var wide = window.matchMedia('(min-width:700px)');
   if (!reduce && !saver && 'IntersectionObserver' in window) {
-    var tiles = [].slice.call(document.querySelectorAll('.tile')), rows = [].slice.call(document.querySelectorAll('.grp'));
-    var sync = function(t){
-      var v = t.querySelector('video');
-      if (t._in && (t._on || t._hot || t.dataset.day === '-1')) {
-        if (!v.getAttribute('src')) v.src = v.dataset.src;
-        var p = v.play();
-        if (p && p.then) p.then(function(){ t.classList.add('playing'); }).catch(function(){});
-      } else if (t._in) {
-        v.pause();
-      } else {
-        v.pause(); t.classList.remove('playing');
-        if (v.getAttribute('src')) { v.removeAttribute('src'); v.load(); }   /* let go of clips that scrolled away */
-      }
-    };
-    var turn = function(step){
-      var n = wide.matches ? 3 : 2;
-      rows.forEach(function(r){
-        var seen = [].filter.call(r.querySelectorAll('.tile'), function(t){ return t._in; });
-        if (step) r._k = (r._k || 0) + 1;
-        [].forEach.call(r.querySelectorAll('.tile'), function(t){ t._on = false; });
-        for (var q = 0; q < Math.min(n, seen.length); q++) seen[((r._k || 0) + q) % seen.length]._on = true;
-        [].forEach.call(r.querySelectorAll('.tile'), sync);
-      });
-    };
+    /* every clip on screen plays; one that scrolls away is paused and let go */
     var io = new IntersectionObserver(function(entries){
-      entries.forEach(function(en){ en.target._in = en.isIntersecting; sync(en.target); });
-      turn(false);
+      entries.forEach(function(en){
+        var t = en.target, v = t.querySelector('video');
+        if (en.isIntersecting) {
+          if (!v.getAttribute('src')) v.src = v.dataset.src;
+          var p = v.play();
+          if (p && p.then) p.then(function(){ t.classList.add('playing'); }).catch(function(){});
+        } else {
+          v.pause(); t.classList.remove('playing');
+          if (v.getAttribute('src')) { v.removeAttribute('src'); v.load(); }
+        }
+      });
     }, {rootMargin: '60px 0px', threshold: 0.2});
-    tiles.forEach(function(t){
-      io.observe(t);
-      t.addEventListener('pointerenter', function(ev){ if (ev.pointerType === 'mouse') { t._hot = true; sync(t); } });
-      t.addEventListener('pointerleave', function(){ if (t._hot) { t._hot = false; sync(t); } });
-    });
-    setInterval(function(){ if (!document.hidden && !document.getElementById('viewer').classList.contains('open')) turn(true); }, 2800);
+    [].forEach.call(document.querySelectorAll('.tile'), function(t){ io.observe(t); });
   }
 
   /* the end of the headline changes every few seconds; ?rot=N holds line N still for checking */
